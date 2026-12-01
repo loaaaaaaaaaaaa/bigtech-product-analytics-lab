@@ -1,5 +1,7 @@
 # BigTech Product Analytics Lab
 
+[![CI](https://github.com/loaaaaaaaaaaaa/bigtech-product-analytics-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/loaaaaaaaaaaaa/bigtech-product-analytics-lab/actions/workflows/ci.yml)
+
 An end-to-end product analytics portfolio project built on two real public
 datasets:
 
