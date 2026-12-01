@@ -1,0 +1,3 @@
+variant,users,total_users,observed_pct,expected_pct
+control,44700,90189.0,49.56,50.0
+treatment,45489,90189.0,50.44,50.0

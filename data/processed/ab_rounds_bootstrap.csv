@@ -1,0 +1,3 @@
+sample,mean_difference,mean_ci95_low,mean_ci95_high,median_difference,median_ci95_low,median_ci95_high
+full,-1.157488453953249,-3.9482406692170233,0.9932628970629508,-1.0,-1.0,0.0
+exclude_max_outlier,-0.04333503360787461,-1.3969736810579714,1.3093102584597824,-1.0,-1.0,0.0

@@ -1,0 +1,14 @@
+{
+  "users": 90189,
+  "control_users": 44700,
+  "treatment_users": 45489,
+  "srm_chi2": 6.9024049496058275,
+  "srm_p_value": 0.008607987810836262,
+  "retention_1_p_value": 0.07440965529691913,
+  "retention_1_absolute_lift": -0.005905169787341458,
+  "retention_7_p_value": 0.001554249975614329,
+  "retention_7_absolute_lift": -0.008201298315205913,
+  "mann_whitney_p_value_after_excluding_max": 0.05089155279145376,
+  "max_game_rounds": 49854,
+  "decision": "Do not roll out gate_40. Day-7 retention is lower and there is no credible compensating engagement gain after outlier sensitivity analysis."
+}

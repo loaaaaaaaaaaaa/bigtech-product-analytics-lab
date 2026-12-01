@@ -1,0 +1,18 @@
+# Local analysis dependencies and caches
+.tools/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw and large derived data
+data/raw/*
+!data/raw/README.md
+data/processed/transactions.parquet
+data/processed/cookie_cats_clean.csv
+*.duckdb
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
