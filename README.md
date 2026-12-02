@@ -1,19 +1,17 @@
-# BigTech Product Analytics Lab
+# Product Analytics Casebook: Retail Growth & A/B Testing
 
 [![CI](https://github.com/loaaaaaaaaaaaa/bigtech-product-analytics-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/loaaaaaaaaaaaa/bigtech-product-analytics-lab/actions/workflows/ci.yml)
 
-An end-to-end product analytics portfolio project built on two real public
-datasets:
+I built this casebook to practise a realistic analysis workflow: start with
+questions, define metrics, clean the data, run the analysis, and finish with a
+decision rather than only a chart.
+
+It uses two public datasets:
 
 1. **Retail growth:** UCI Online Retail II with 1,033,036 invoice lines,
    39,516 valid merchandise orders and 5,942 identified customers.
 2. **A/B experiment:** Cookie Cats randomized experiment with 90,189 mobile-game
    players.
-
-The project is designed to demonstrate the work expected from a data analyst
-intern at a medium or large technology company: SQL extraction and modelling,
-metric design, experimentation, sensitivity analysis, BI, business judgement and
-reproducible delivery.
 
 ![Streamlit dashboard preview](assets/dashboard_preview.png)
 
@@ -39,15 +37,20 @@ reproducible delivery.
   game-round difference is only -0.04 and no meaningful engagement gain remains.
 - Decision: **do not roll out gate_40**.
 
-## Why this project is different from a tutorial
+## Scope
 
-- Real transaction and randomized experiment data, not a hand-crafted dashboard.
-- SQL star schema with separate sales, returns and non-product adjustment logic.
-- Cohort retention and RFM calculations are implemented in SQL, not hard-coded.
-- The A/B test includes sample-ratio checks, adjusted p-values, confidence
-  intervals, pre/post outlier sensitivity and a business decision.
-- The pipeline includes tests, public-data download, DuckDB, Excel and an
-  interactive Streamlit dashboard.
+The retail part focuses on revenue concentration and customer lifecycle. The
+experiment part focuses on whether gate_40 improves retention or engagement.
+Both analyses use the same treated sales/experiment data that feed the reports
+and dashboard; there are no manually typed result tables.
+
+Several modelling choices are documented in
+[docs/analysis_log.md](docs/analysis_log.md), including the decision to separate
+returns and non-product adjustment codes, and why subgroup effects were not
+invented for Cookie Cats.
+
+The actual construction and review timeline is recorded in
+[docs/project_timeline.md](docs/project_timeline.md).
 
 ## Architecture
 
@@ -142,6 +145,16 @@ python -m unittest discover -s tests -p "test_*.py" -v
   fabricated subgroup effect analysis is reported.
 - The experiment SRM result is above a strict 0.1% alarm threshold but below 1%;
   this is documented as a monitoring risk.
+- The last retail month is partial and is marked in the dashboard.
+
+## Next steps
+
+- Join retail transactions to advertising cost or margin data before recommending
+  budget changes.
+- Run a new win-back A/B test for At Risk customers and estimate incremental
+  profit rather than raw conversion.
+- Repeat the gate experiment with pre-treatment covariates and a pre-registered
+  segment analysis.
 
 ## Data sources and licenses
 

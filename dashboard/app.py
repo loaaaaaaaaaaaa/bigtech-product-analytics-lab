@@ -57,7 +57,7 @@ def load_data():
     ab_summary,
 ) = load_data()
 
-st.title("Product Analytics Lab")
+st.title("Product Analytics Casebook")
 st.caption(
     "Retail growth diagnosis on UCI Online Retail II + experiment evaluation "
     "on the Cookie Cats A/B test"
